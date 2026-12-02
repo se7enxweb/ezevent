@@ -28,7 +28,7 @@ class ezeventInfo
     static function info()
     {
         return array( 'Name'      => "eZ Publish Event",
-                      'Version'   => "//autogentag//",
+                      'Version'   => "1.3.1",
                       'Copyright' => "Copyright (C) 1999-2013 eZ Systems AS",
                       'License'   => "GNU General Public License v2.0"
                     );
